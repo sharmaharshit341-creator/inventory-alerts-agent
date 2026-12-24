@@ -1,0 +1,7 @@
+sku,current_stock,avg_daily_sales,lead_time_days
+DEMO-BOTTLE,40,8,10
+DEMO-MUG,500,4,7
+DEMO-LAMP,120,6,12
+DEMO-CHAIR,0,3,15
+DEMO-BAG,260,5,14
+DEMO-CLOCK,90,0,10
